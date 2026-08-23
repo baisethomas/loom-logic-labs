@@ -6,9 +6,9 @@ Loom & Logic Labs is where I explore and build products that connect real operat
 
 ## Selected work
 
-### Ternary
+### [Ternary](https://github.com/baisethomas/ternary-review-agent)
 
-Private-source AI code review system that processes GitHub pull requests, runs changes in isolated Vercel Sandbox environments, combines test evidence with model analysis, and publishes structured findings back to GitHub. The system includes durable review orchestration, retries, concurrency controls, repository context retrieval, policy management, feedback tracking, and an auditable event ledger.
+AI code review system that processes GitHub pull requests, runs changes in isolated Vercel Sandbox environments, combines test evidence with model analysis, and publishes structured findings back to GitHub. The system includes durable review orchestration, retries, concurrency controls, repository context retrieval, policy management, feedback tracking, and an auditable event ledger.
 
 ### [Granted AI](https://github.com/baisethomas/granted-ai)
 
